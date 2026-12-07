@@ -1,0 +1,6 @@
+{
+  "name": "GMod Model Forge",
+  "description": "Garry's Mod roleplay sunucuları için 3D PlayerModel özelleştirme, kemik hizalama, VMT/VTF dönüştürme ve tek tıkla addon paketleme stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
